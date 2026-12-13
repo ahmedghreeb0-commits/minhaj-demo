@@ -42,7 +42,7 @@ school-platform-demo/
 ├── index.html
 ├── README.md
 └── assets/
-    ├── css/styles.css
+    ├── css/styles.css       التنسيقات + خط Cairo مضمّن (base64)
     ├── js/
     │   ├── data.js          بيانات وهمية (4 مدارس، 60 طالب، 12 مدرس)
     │   ├── charts.js        رسوم SVG بدون مكتبات
@@ -50,7 +50,6 @@ school-platform-demo/
     │   ├── shell.js         الدخول والقائمة والتوجيه
     │   ├── views-main.js    لوحة التحكم والطلبة وملف الطالب
     │   └── views-more.js    المدرسون والفصول والرسوم والتقارير
-    └── fonts/               (محذوف: الخط مضمّن داخل styles.css كـ base64)
 ```
 
 مفيش أي مكتبات خارجية ولا CDN، وخط Cairo مضمّن داخل `styles.css` نفسه، فالموقع يشتغل أوفلاين بالكامل من ملف واحد للتصميم.
